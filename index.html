@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bluffy Bee – Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Bluffy Bee Chrome extension. It collects nothing.">
+<link rel="icon" href="icon128.png">
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1b; --muted: #66645c; --line: #ebe7da; --accent: #9a6a00; --chip: #fff8e1; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151513; --fg: #ecebe6; --muted: #a3a197; --line: #2d2c27; --accent: #fcbb10; --chip: #1f1d16; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 48px; height: 48px; }
+  header b { font-size: 20px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 24px 0 4px; letter-spacing: -.5px; }
+  .date { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  a { color: var(--accent); }
+  code { font-size: 14px; background: var(--chip); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+  .big { background: var(--chip); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+  .table { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td:first-child { white-space: nowrap; font-weight: 600; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="icon128.png" alt=""><b>Bluffy Bee</b></header>
+  <h1>Privacy Policy</h1>
+  <p class="date">Last updated: November 30, 2026</p>
+
+  <p>Bluffy Bee is a browser extension that shows the size, spacing, colours, typography and effects of elements on the web page you are looking at, and lets you copy those values.</p>
+
+  <h2>What it collects</h2>
+  <p class="big"><strong>Nothing.</strong> The extension does not collect, store, sell or share any personal data, browsing history, page content or usage data. It has no server and sends nothing to the developer or anyone else.</p>
+
+  <h2>What stays on your computer</h2>
+  <ul>
+    <li>Nothing is saved. Bluffy Bee uses no cookies, no local storage and no sync storage.</li>
+    <li>While the inspector is on, it reads the page's layout and styles <strong>locally in your browser</strong>, only to draw the measurements you see. It stops when you press Esc, click the icon again or reload the page.</li>
+    <li>When you click a copy button, the value or image goes to <strong>your clipboard</strong> and nowhere else.</li>
+  </ul>
+
+  <h2>How permissions are used</h2>
+  <div class="table">
+  <table>
+    <tr><th>Permission</th><th>Used for</th></tr>
+    <tr><td>Active tab</td><td>Running the inspector only on the tab where you click the Bluffy Bee icon or press its shortcut (Alt+Shift+I). It has no access to any other tab.</td></tr>
+    <tr><td>Scripting</td><td>Loading the inspector into that tab when you click the icon. No script is loaded anywhere else, and no remote code is used.</td></tr>
+    <tr><td>Read data on all websites <em>(optional)</em></td><td>Not asked for at install. Only asked for if you choose to copy an image from a site that blocks other pages from reading its images. With it, the extension downloads <strong>only the image you clicked</strong>, without your cookies, and puts it on your clipboard. Images on private or local networks are never fetched. You can remove it any time in <code>chrome://extensions</code> → Bluffy Bee → Details → Site access.</td></tr>
+  </table>
+  </div>
+
+  <h2>Third parties</h2>
+  <p>None. The extension contains no analytics, ads or third-party code.</p>
+
+  <h2>Limited use</h2>
+  <p>Bluffy Bee's use of information follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: open an issue at <a href="https://github.com/seeamahmod/bluffy-bee-privacy/issues">github.com/seeamahmod/bluffy-bee-privacy/issues</a>.</p>
+
+  <footer>Bluffy Bee is open source on <a href="https://github.com/seeamahmod/bluffy-bee">GitHub</a> · © 2026 Seeam Ahmod</footer>
+</main>
+</body>
+</html>
